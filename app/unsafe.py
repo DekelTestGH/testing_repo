@@ -21,3 +21,9 @@ def run_eval():
 def sys_cmd():
     os.system("ls " + request.args.get("path"))
     return "ok"
+
+
+@app.route("/sys2")
+def sys_cmd2():
+    os.system("cat " + request.args.get("f"))
+    return "ok"
